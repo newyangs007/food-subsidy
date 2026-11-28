@@ -342,6 +342,27 @@ def run():
             continue
         frag += (f'<div class="rl-g"><a class="rl-s" href="r/{urllib.parse.quote(s)}/">{E(sido_full.get(s, s))}</a>'
                  + ''.join(f'<a href="r/{urllib.parse.quote(s)}/{urllib.parse.quote(g)}/">{E(g)}</a>' for g in sorted(gs)) + '</div>')
+    # 지금 접수 중·접수 예정인 지역을 글자로 요약(검색 로봇·AI가 메인에서 바로 읽을 수 있게)
+    def cur0(es):
+        y = max(x['year'] for x in es)
+        return sorted([e for e in es if e['year'] == y], key=lambda e: {'on': 0, 'soon': 1, 'off': 2}[status(e, today)])[0]
+    live = [(s, g, cur0(es)) for s in sido_order for g, es in sorted((by.get(s) or {}).items())]
+    on_l = [x for x in live if status(x[2], today) == 'on']
+    soon_l = [x for x in live if status(x[2], today) == 'soon']
+    def li(s, g, e):
+        return (f'<li><a href="r/{urllib.parse.quote(s)}/{urllib.parse.quote(g)}/">{E(s)} {E(g)}</a> — '
+                f'{E(amount(e))} · 신청기간 {E(period(e))}</li>')
+    summ = (f'<div class="rl-sum"><p><b>{E(ko_date(today))} 기준</b> 음식물처리기 보조금 접수 중 {len(on_l)}곳'
+            + (f' · 접수 예정 {len(soon_l)}곳' if soon_l else '') + '</p>')
+    if on_l:
+        summ += '<h3>지금 접수 중</h3><ul>' + ''.join(li(*x) for x in on_l) + '</ul>'
+    if soon_l:
+        summ += '<h3>접수 예정</h3><ul>' + ''.join(li(*x) for x in soon_l) + '</ul>'
+    if not on_l and not soon_l:
+        summ += '<p>현재 접수 중인 공고가 없습니다. 지자체 공고는 보통 1~3월에 새로 나옵니다.</p>'
+    summ += '</div>'
+    frag = summ + frag
+
     print(f'지역 페이지 {len(pages)}개 · sitemap.xml · rss.xml')
     return {'links': frag, 'year': year, 'n_on': n_on, 'n_reg': sum(len(v) for v in by.values())}
 
