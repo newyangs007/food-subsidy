@@ -36,7 +36,12 @@ jobs:
         run: |
           git config user.name  "subsidy-bot"
           git config user.email "subsidy-bot@users.noreply.github.com"
-          git add coupang.json index.html sitemap.xml rss.xml r
+          git add coupang.json index.html sitemap.xml rss.xml r products llms.txt robots.txt
           git diff --cached --quiet || git commit -m "쿠팡 인기 제품 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase -q || true
           git push
+      - name: 바뀐 페이지를 검색엔진에 알림(IndexNow · Bing·네이버)
+        continue-on-error: true
+        run: |
+          sleep 60
+          python scripts/indexnow.py --since ${{ github.sha }}

@@ -26,6 +26,7 @@ t = t.replace('/*__EMBED__*/', js)
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_pages
 pg = build_pages.run()
+import build_extra; build_extra.run()   # 인증 제품 페이지·llms.txt·robots.txt (AI 검색용)
 desc = (f"전국 {pg['n_reg']}개 시·군·구의 {pg['year']}년 음식물처리기(가정용 소형감량기) 구매 보조금 공고를 지도와 지역 검색으로 찾습니다. "
         f"현재 접수 중 {pg['n_on']}곳 · 지원금·신청기간·대상·서류·전화번호·공고 원문 링크 제공.")
 ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': '전국 음식물처리기 보조금 대동여지도',

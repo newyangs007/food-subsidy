@@ -1,0 +1,31 @@
+name: 검색엔진에 새 페이지 알림 (IndexNow)
+
+# 사람이 올린 커밋에서 sitemap.xml이 바뀌었거나, Actions 탭에서 수동 실행할 때 동작합니다.
+# 2시간 자동 점검(update.yml)·쿠팡 갱신(coupang.yml)은 각자 마지막 단계에서 알림을 보냅니다.
+on:
+  push:
+    branches: [main]
+    paths: ["sitemap.xml"]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "사이트맵 전체 주소를 알림"
+        type: boolean
+        default: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: GitHub Pages 배포 대기
+        run: sleep 90
+      - name: IndexNow 알림 (Bing·네이버 등)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then
+            python scripts/indexnow.py --all
+          else
+            python scripts/indexnow.py --since HEAD~1
+          fi

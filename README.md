@@ -97,3 +97,5 @@
 - 메인 하단 '지역별 음식물처리기 보조금 바로가기'는 검색 로봇이 지역 페이지를 찾아가는 길입니다.
 - 지역 페이지의 '지도에서 보기'는 `?r=서울|강남구`로 메인에 들어와 그 지역을 바로 선택합니다.
 - 공유 미리보기 이미지: `og.png`. 네이버 확인 태그는 `src/index.template.html`의 안내 주석 아래에 넣으세요.
+- `scripts/build_extra.py`(build_pages 다음 실행): `products/`(보조금 대상 인증 제품 전체 목록 페이지), `llms.txt`(ChatGPT·Claude·Perplexity 등 AI 검색용 사이트 요약), `robots.txt`(AI 검색 크롤러 명시 허용), 사이트맵에 `products/` 추가.
+- **IndexNow 자동 알림**: 새로 생기거나 바뀐 페이지를 Bing·네이버 등에 바로 알립니다(`scripts/indexnow.py`, 키 파일 `9ec7581fc1d2b2c9842c2da363b46700.txt` — 지우지 마세요). 2시간 점검·쿠팡 갱신 워크플로 마지막 단계와, 사람이 sitemap.xml을 바꿔 올릴 때(`indexnow.yml`) 실행됩니다. Actions 탭 → '검색엔진에 새 페이지 알림' → Run workflow 로 전체 재알림도 가능합니다.
