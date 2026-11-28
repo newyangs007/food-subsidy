@@ -674,6 +674,8 @@ function load(isRefresh){
   sweep(); setTimeout(sweep,1500); setTimeout(sweep,5000);
 })();
 var h0=location.hash.slice(1); if (['products','radar'].indexOf(h0)>=0) S.view=h0;
+/* 지역 페이지(r/시도/시군구/)의 '지도에서 보기' → ?r=서울|강남구 로 들어오면 그 지역을 바로 선택 */
+try{ var r0=new URLSearchParams(location.search).get('r'); if (r0){ var rp=r0.split('|'); S.sido=rp[0]||null; S.sgg=rp[1]||null; S.status='all'; } }catch(_e){}
 setView(S.view);
 var LAST=0;
 load(false);
