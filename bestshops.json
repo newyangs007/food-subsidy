@@ -1,9 +1,9 @@
 {
-"updated_at": "2026-12-01T06:39:09+09:00",
+"updated_at": "2026-12-01T20:01:21+09:00",
 "source": "https://bestshop.lge.co.kr/shop/findBestshop",
 "event": "MC11804002",
 "reserve_any": "https://bestshop.lge.co.kr/counselReserve/store/MC11804002?apartCode=&modelId=&managerCode=&device=w&inputUrl=L2NvdW5zZWxSZXNlcnZlL21haW4vTUMxMTgwNDAwMj9zdG9yZUlkPSZhcGFydENvZGU9Jm1hbmFnZXJDb2RlPSZtb2RlbElkPSZldmVudEhhbGxGbGFnPQ%3D%3D&eventHallFlag=",
-"count": 427,
+"count": 423,
 "items": [
 {
 "id": "ST00000300",
@@ -3178,19 +3178,6 @@
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00005647"
 },
 {
-"id": "ST00003965",
-"name": "강동구청역점",
-"tel": "02-577-4242",
-"region": "서울|강동구",
-"dong": "성내동",
-"addr": "서울특별시 강동구 올림픽로 542(성내동)LG 베스트샵 강동구청역점",
-"lat": "37.53056344372196",
-"lng": "127.12142085688183",
-"type": "베스트샵",
-"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00003965/reserve?counselEventNo=MC11804002",
-"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00003965"
-},
-{
 "id": "ST00003748",
 "name": "강동본점",
 "tel": "02-488-0650",
@@ -3774,19 +3761,6 @@
 "type": "베스트샵",
 "reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00000053/reserve?counselEventNo=MC11804002",
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00000053"
-},
-{
-"id": "ST00002669",
-"name": "문래점",
-"tel": "02-2637-5511",
-"region": "서울|영등포구",
-"dong": "문래동3가",
-"addr": "서울특별시 영등포구 당산로 37(문래동3가)LG전자 베스트샵 문래점",
-"lat": "37.5182639",
-"lng": "126.8944833",
-"type": "베스트샵",
-"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00002669/reserve?counselEventNo=MC11804002",
-"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00002669"
 },
 {
 "id": "ST00005582",
@@ -4450,19 +4424,6 @@
 "type": "베스트샵",
 "reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00002570/reserve?counselEventNo=MC11804002",
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00002570"
-},
-{
-"id": "ST00028001",
-"name": "나주혁신점",
-"tel": "061-820-7515",
-"region": "전남광주|나주시",
-"dong": "빛가람동",
-"addr": "전남광주통합특별시 나주시 배멧2길 24 LG전자 베스트샵 나주혁신점",
-"lat": "35.0198976",
-"lng": "126.7939564",
-"type": "베스트샵",
-"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00028001/reserve?counselEventNo=MC11804002",
-"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00028001"
 },
 {
 "id": "ST00002568",
@@ -5464,19 +5425,6 @@
 "type": "베스트샵",
 "reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00002533/reserve?counselEventNo=MC11804002",
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00002533"
-},
-{
-"id": "ST00002867",
-"name": "산남점",
-"tel": "043-294-5577",
-"region": "충북|청주시",
-"dong": "산남동",
-"addr": "충청북도 청주시 서원구 산남로 3 LG전자 베스트샵 산남점 (산남동)",
-"lat": "36.61220228689198",
-"lng": "127.4737745252186",
-"type": "베스트샵",
-"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00002867/reserve?counselEventNo=MC11804002",
-"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00002867"
 },
 {
 "id": "ST00005560",
