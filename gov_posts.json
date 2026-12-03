@@ -1,19 +1,7 @@
 {
- "updated_at": "2026-12-02T20:08:23+09:00",
+ "updated_at": "2026-12-04T00:26:53+09:00",
  "rule": "지자체 누리집 게시글만 · 제목에 사업연도 포함 · 최대 3회 재확인",
  "items": [
-  {
-   "title": "2026년 가정용 음식물쓰레기 처리기 지원사업 1차 선정 대상자 증빙서류 제출",
-   "link": "https://www.bsjunggu.go.kr/board/view.junggu?boardId=BBS_0000001&menuCd=DOM_000000103001001000&dataSid=260552",
-   "date": "2026-10-02",
-   "year": 2026,
-   "sido": "부산",
-   "sigungu": "중구",
-   "via": "search",
-   "checks": 0,
-   "checked_at": "2026-11-30T17:13:03+09:00",
-   "first_seen": "2026-11-20T00:40:31+09:00"
-  },
   {
    "title": "2026년 수영구 가정용 음식물 쓰레기 처리기 지원사업 실시 알림",
    "link": "https://www.suyeong.go.kr/board/view.suyeong?boardId=BBS_0000001&menuCd=DOM_000000103001001000&dataSid=375442",
@@ -35,7 +23,7 @@
    "sigungu": "구로구",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -47,7 +35,7 @@
    "sigungu": "구로구",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -59,7 +47,7 @@
    "sigungu": "구로구",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -71,7 +59,7 @@
    "sigungu": "광진구",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -83,7 +71,7 @@
    "sigungu": "남양주시",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -95,7 +83,7 @@
    "sigungu": "서구",
    "via": "search",
    "checks": 2,
-   "checked_at": "2026-12-02T20:08:23+09:00",
+   "checked_at": "2026-12-04T00:26:53+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   },
   {
@@ -106,7 +94,7 @@
    "sido": "충북",
    "sigungu": "진천군",
    "via": "search",
-   "checks": 2,
+   "checks": 0,
    "checked_at": "2026-12-02T20:08:23+09:00",
    "first_seen": "2026-11-20T00:40:31+09:00"
   }
