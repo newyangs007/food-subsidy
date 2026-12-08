@@ -1,9 +1,9 @@
 {
-"updated_at": "2026-12-08T00:25:50+09:00",
+"updated_at": "2026-12-08T14:22:28+09:00",
 "source": "https://bestshop.lge.co.kr/shop/findBestshop",
 "event": "MC11804002",
 "reserve_any": "https://bestshop.lge.co.kr/counselReserve/store/MC11804002?apartCode=&modelId=&managerCode=&device=w&inputUrl=L2NvdW5zZWxSZXNlcnZlL21haW4vTUMxMTgwNDAwMj9zdG9yZUlkPSZhcGFydENvZGU9Jm1hbmFnZXJDb2RlPSZtb2RlbElkPSZldmVudEhhbGxGbGFnPQ%3D%3D&eventHallFlag=",
-"count": 423,
+"count": 422,
 "items": [
 {
 "id": "ST00000300",
@@ -2383,19 +2383,6 @@
 "type": "베스트샵",
 "reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00000633/reserve?counselEventNo=MC11804002",
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00000633"
-},
-{
-"id": "ST00000630",
-"name": "불로점",
-"tel": "053-985-4276",
-"region": "대구|동구",
-"dong": "불로동",
-"addr": "대구광역시 동구 팔공로 169(불로동)LG 베스트샵 불로점",
-"lat": "35.91414200135177",
-"lng": "128.64060149800343",
-"type": "베스트샵",
-"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00000630/reserve?counselEventNo=MC11804002",
-"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00000630"
 },
 {
 "id": "ST00005427",
