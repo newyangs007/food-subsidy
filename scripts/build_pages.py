@@ -147,7 +147,7 @@ def page(depth, title, desc, canon, body, crumbs, ld_extra=(), og_type='article'
 <nav class="bc" aria-label="위치">{bc}</nav>
 {body}
 <footer>이 사이트는 정부 공식 사이트가 아닙니다. 지원 여부·금액·서류는 반드시 해당 지자체 공고문과 담당 부서에서 최종 확인하세요. 지자체 예산이 소진되면 접수가 조기 마감될 수 있습니다.<br>
-페이지 갱신 {E(datetime.now(KST).strftime('%Y-%m-%d %H:%M'))} (KST) · 2시간마다 자동 점검 · <a href="{HOME(depth)}">지도에서 전국 현황 보기</a> · <a href="{rel(depth)}">지역별 목록</a></footer>
+페이지 갱신 {E(datetime.now(KST).strftime('%Y-%m-%d %H:%M'))} (KST) · 2시간마다 자동 점검 · <a href="{HOME(depth)}">지도에서 전국 현황 보기</a> · <a href="{rel(depth)}">지역별 목록</a><br>운영 Jake · <a href="/about.html">운영자 소개</a> · <a href="/contact.html">문의</a> · <a href="/privacy.html">전체 개인정보처리방침</a></footer>
 </div></body></html>
 """
 
