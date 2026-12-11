@@ -1,9 +1,9 @@
 {
-"updated_at": "2026-12-11T10:48:19+09:00",
+"updated_at": "2026-12-12T03:23:31+09:00",
 "source": "https://bestshop.lge.co.kr/shop/findBestshop",
 "event": "MC11804002",
 "reserve_any": "https://bestshop.lge.co.kr/counselReserve/store/MC11804002?apartCode=&modelId=&managerCode=&device=w&inputUrl=L2NvdW5zZWxSZXNlcnZlL21haW4vTUMxMTgwNDAwMj9zdG9yZUlkPSZhcGFydENvZGU9Jm1hbmFnZXJDb2RlPSZtb2RlbElkPSZldmVudEhhbGxGbGFnPQ%3D%3D&eventHallFlag=",
-"count": 422,
+"count": 423,
 "items": [
 {
 "id": "ST00000300",
@@ -5438,6 +5438,19 @@
 "type": "베스트샵",
 "reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00000408/reserve?counselEventNo=MC11804002",
 "page": "https://bestshop.lge.co.kr/storehub/dtl-ST00000408"
+},
+{
+"id": "ST00002867",
+"name": "스타필드 청주점",
+"tel": "070-8209-7274",
+"region": "충북|청주시",
+"dong": "율량동",
+"addr": "충청북도 청주시 청원구 충청대로 114 LG전자 베스트샵 스타필드 청주점",
+"lat": "36.6665801",
+"lng": "127.4945043",
+"type": "베스트샵",
+"reserve": "https://bestshop.lge.co.kr/storehub/dtl-ST00002867/reserve?counselEventNo=MC11804002",
+"page": "https://bestshop.lge.co.kr/storehub/dtl-ST00002867"
 },
 {
 "id": "ST00002810",
