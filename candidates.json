@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:30:42+09:00",
+ "updated_at": "2026-12-11T10:23:23+09:00",
  "keywords": [
   "음식물처리기 보조금",
   "음식물처리기 지원금",
@@ -42,7 +42,7 @@
    "source": "연합뉴스",
    "source_url": "https://www.yna.co.kr",
    "year": 2026,
-   "keyword": "음식물처리기 구매 지원",
+   "keyword": "음식물류 폐기물 감량기 지원",
    "region": "서울|마포구",
    "sido": "서울",
    "sigungu": "마포구",
@@ -146,6 +146,22 @@
    "first_seen": "2026-11-18T06:39:47+09:00"
   },
   {
+   "title": "부천시 음식물 처리기 지원 보조금 신청 노하우와 후기 - 브런치",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxYlowVm16cVJVVGRXanYwSGtwalpVM0dlOFhSRjZITkpKVDI1Zmx6MlBFTmt2VEtieXFyT3JfMDQ4MkZSMjVOY3JTZTRyRkR1Z1J3?oc=5",
+   "desc": "부천시 음식물 처리기 지원 보조금 신청 노하우와 후기 브런치",
+   "published": "2026-09-25T16:00:00+09:00",
+   "via": "google-news",
+   "source": "브런치",
+   "source_url": "https://brunch.co.kr",
+   "year": 2026,
+   "keyword": "\"부천시\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
+   "region": "경기|부천시",
+   "sido": "경기",
+   "sigungu": "부천시",
+   "gov": false,
+   "first_seen": "2026-12-11T10:23:23+09:00"
+  },
+  {
    "title": "의정부시 음식물 처리기 지원금 신청 방법은? 완벽정리 - 브런치",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wTnF1dkk3ZXV4R0RYOFFDbF9ZbXNJT2tLZVN5ZU9TTHJ4NHQwa05FSWE4QlJ3N0VneUVzQjdhTWcyQzBfekxnWnR1VDZtM1VlblI4?oc=5",
    "desc": "의정부시 음식물 처리기 지원금 신청 방법은? 완벽정리 브런치",
@@ -176,6 +192,22 @@
    "sigungu": "달서구",
    "gov": false,
    "first_seen": "2026-11-27T03:19:28+09:00"
+  },
+  {
+   "title": "[가전 트렌드] 세대당 최대 21만 원… 동작구, 가정용 음식물 감량기 100대 지원 外 - 베이비뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85eWRLdUZ0a1daUnRhLXk4SER3OVVxYXVWZ0Rmb1E0d0JQSFBDWEl1OXNqNVNtbXJNNHR6Umg2NndBMm91X3pQWHRGNThsMFpBRml2Q3BjR3VCVGtNY1dHUlRpUDcwMDd4eERiRg?oc=5",
+   "desc": "[가전 트렌드] 세대당 최대 21만 원… 동작구, 가정용 음식물 감량기 100대 지원 外 베이비뉴스",
+   "published": "2026-08-18T16:00:00+09:00",
+   "via": "google-news",
+   "source": "베이비뉴스",
+   "source_url": "https://www.ibabynews.com",
+   "year": 2026,
+   "keyword": "\"동작구\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
+   "region": "서울|동작구",
+   "sido": "서울",
+   "sigungu": "동작구",
+   "gov": false,
+   "first_seen": "2026-12-11T10:23:23+09:00"
   },
   {
    "title": "양천구, 가정용 음식물류폐기물 소형감량기 구매비 지원 - 시정일보",
