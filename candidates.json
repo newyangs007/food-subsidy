@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:46:18+09:00",
+ "updated_at": "2026-12-18T03:54:31+09:00",
  "keywords": [
   "음식물처리기 보조금",
   "음식물처리기 지원금",
@@ -26,7 +26,7 @@
    "source": "경인신문",
    "source_url": "https://www.asn24.com",
    "year": 2026,
-   "keyword": "음식물처리기 구매 지원",
+   "keyword": "음식물처리기 보조금",
    "region": "경기|과천시",
    "sido": "경기",
    "sigungu": "과천시",
@@ -210,6 +210,22 @@
    "first_seen": "2026-12-17T07:58:49+09:00"
   },
   {
+   "title": "양천구, 가정용 음식물류폐기물 소형감량기 구매비 지원 - 시정일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16aHRUQkNxNXR3VWVXSXdvTWhKZDY3VExwdWctWFNYdkJDRmlDd3M5VnVOY1RuZnpkWUZWbHdmQmZiZHVjckMwYmpCVEpIR2lYSzhjN1lodjNMRTAyUmtXZXhCZGI4U1ZJc1dR?oc=5",
+   "desc": "양천구, 가정용 음식물류폐기물 소형감량기 구매비 지원 시정일보",
+   "published": "2026-08-14T16:00:00+09:00",
+   "via": "google-news",
+   "source": "시정일보",
+   "source_url": "https://www.sijung.co.kr",
+   "year": 2026,
+   "keyword": "\"양천구\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
+   "region": "서울|양천구",
+   "sido": "서울",
+   "sigungu": "양천구",
+   "gov": false,
+   "first_seen": "2026-12-18T03:54:31+09:00"
+  },
+  {
    "title": "음식물처리기 지원금 언제쯤…은평구 \"올해 사업 여부 미정\" - 뉴시스",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhdmFSOGFScmhuZE1oT25hakswRHlwVk5aZ18tbUNod2hoLXc1QXpsd0lNdE9fN0dIa0NpZDlQV2tQZVZGSHNqYjJJRmpVX196WGdOZnY4RjdxMElZVEdOSmtR?oc=5",
    "desc": "음식물처리기 지원금 언제쯤…은평구 \"올해 사업 여부 미정\" 뉴시스",
@@ -233,22 +249,6 @@
    "via": "google-news",
    "source": "경북일보",
    "source_url": "https://www.kyongbuk.co.kr",
-   "year": 2026,
-   "keyword": "\"경산시\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
-   "region": "경북|경산시",
-   "sido": "경북",
-   "sigungu": "경산시",
-   "gov": false,
-   "first_seen": "2026-11-30T08:54:54+09:00"
-  },
-  {
-   "title": "경산시, 가정용 음식물류 폐기물 감량기 구매 지원 - 경북신문",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxX0xtUkp6VDZ4NG1VV2VQcm1PNDN1RG8tbzRDSkVndnUtV2I5QmQyeHFYMmlfOWdzeEJXeXp6SkFMbzdveUllVkh6V2lza21UV202UG1Sdk0?oc=5",
-   "desc": "경산시, 가정용 음식물류 폐기물 감량기 구매 지원 경북신문",
-   "published": "2026-07-02T16:00:00+09:00",
-   "via": "google-news",
-   "source": "경북신문",
-   "source_url": "https://www.kbsm.net",
    "year": 2026,
    "keyword": "\"경산시\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
    "region": "경북|경산시",
