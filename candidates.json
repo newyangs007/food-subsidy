@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:31:25+09:00",
+ "updated_at": "2026-12-17T21:46:18+09:00",
  "keywords": [
   "음식물처리기 보조금",
   "음식물처리기 지원금",
@@ -18,22 +18,6 @@
  ],
  "items": [
   {
-   "title": "최지희 과천시의원, 시민 지원사업 운영 개선·음식물처리기 구매 지원 제안 - 신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EbEtMejBVeWRCZkN5Y1dvMUxqTGJQLXE3WmlzUHJETDdTbnBEUEhvaWJIY0FjQkNyckFnbjgzN2pyeVdsWUlKdlZvVW9HYTB1eWFKMU0tT285Z2lheDR3RmJnNVlBZ1VBcjVTTUVmRlI?oc=5",
-   "desc": "최지희 과천시의원, 시민 지원사업 운영 개선·음식물처리기 구매 지원 제안 신아일보",
-   "published": "2026-12-14T16:58:17+09:00",
-   "via": "google-news",
-   "source": "신아일보",
-   "source_url": "https://www.shinailbo.co.kr",
-   "year": 2026,
-   "keyword": "음식물처리기 보조금",
-   "region": "경기|과천시",
-   "sido": "경기",
-   "sigungu": "과천시",
-   "gov": false,
-   "first_seen": "2026-12-15T13:52:36+09:00"
-  },
-  {
    "title": "과천시의회 최지희 의원, 시민 지원사업 운영 개선·가정용 음식물처리기 구매지원 제안 - 경인신문",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWnhUbThGbXo0YVFVM0c4U2Jva2l6WWVNY3h1U0VmX2VuVzF1bjFScU5mTkVOaF9UOTNnNlRObDBlUU54NG9oN1I1M1lYWUtMZDZMVU5UTnYxQXIwOUszU0xEcF91aDg?oc=5",
    "desc": "과천시의회 최지희 의원, 시민 지원사업 운영 개선·가정용 음식물처리기 구매지원 제안 경인신문",
@@ -42,7 +26,7 @@
    "source": "경인신문",
    "source_url": "https://www.asn24.com",
    "year": 2026,
-   "keyword": "음식물처리기 보조금",
+   "keyword": "음식물처리기 구매 지원",
    "region": "경기|과천시",
    "sido": "경기",
    "sigungu": "과천시",
@@ -80,6 +64,22 @@
    "sigungu": "마포구",
    "gov": false,
    "first_seen": "2026-11-18T06:39:47+09:00"
+  },
+  {
+   "title": "마포구, 가정용 음식물쓰레기 감량기 구매비 30% 지원 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUzMxb0I4WVRpOHRDTzA5bUdzdTkzTnN4QUlwbWpwUm5sZHgzWU5HT0ZRT1h5Y21pOE11bzJZUjdtRnlmN0Z3dGpqSnM4RUhnN3hkcG5rMDVnSG_SAWBBVV95cUxNbFlBRmM4LXZRSVZmSDhrZmxLZjVGMGFpNF9EaVhjaTliRjMzQnpRR0MwMDlLaWNiMjZJaHhQcTd1bnZqZnd5Zmpnbm9HNFhVd3RJLUpkdEVfcWV4SGdWR0M?oc=5",
+   "desc": "마포구, 가정용 음식물쓰레기 감량기 구매비 30% 지원 연합뉴스",
+   "published": "2026-10-26T16:00:00+09:00",
+   "via": "google-news",
+   "source": "연합뉴스",
+   "source_url": "https://www.yna.co.kr",
+   "year": 2026,
+   "keyword": "음식물류 폐기물 감량기 지원",
+   "region": "서울|마포구",
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gov": false,
+   "first_seen": "2026-12-17T21:46:18+09:00"
   },
   {
    "title": "천안시 음식물 처리기 지원금 신청 바로가기 - 브런치",
@@ -208,22 +208,6 @@
    "sigungu": "동작구",
    "gov": false,
    "first_seen": "2026-12-17T07:58:49+09:00"
-  },
-  {
-   "title": "양천구, 가정용 음식물류폐기물 소형감량기 구매비 지원 - 시정일보",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16aHRUQkNxNXR3VWVXSXdvTWhKZDY3VExwdWctWFNYdkJDRmlDd3M5VnVOY1RuZnpkWUZWbHdmQmZiZHVjckMwYmpCVEpIR2lYSzhjN1lodjNMRTAyUmtXZXhCZGI4U1ZJc1dR?oc=5",
-   "desc": "양천구, 가정용 음식물류폐기물 소형감량기 구매비 지원 시정일보",
-   "published": "2026-08-14T16:00:00+09:00",
-   "via": "google-news",
-   "source": "시정일보",
-   "source_url": "https://www.sijung.co.kr",
-   "year": 2026,
-   "keyword": "\"양천구\" (\"음식물처리기\" OR \"감량기\" OR \"음식물 처리기\" OR \"음식물폐기물\" OR \"소형감량기\") (보조금 OR 지원금 OR 지원) when:180d",
-   "region": "서울|양천구",
-   "sido": "서울",
-   "sigungu": "양천구",
-   "gov": false,
-   "first_seen": "2026-11-18T06:39:47+09:00"
   },
   {
    "title": "음식물처리기 지원금 언제쯤…은평구 \"올해 사업 여부 미정\" - 뉴시스",
