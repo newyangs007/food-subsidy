@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-18T21:25:26+09:00",
+"updated_at": "2026-12-19T08:29:46+09:00",
 "target_years": [
 2026,
 2027
@@ -18,10 +18,10 @@
 "regions_total": 230,
 "years": {
 "2026": {
-"updated_at": "2026-12-18T21:25:26+09:00",
+"updated_at": "2026-12-19T08:29:46+09:00",
 "regions": {
 "서울|강남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -35,7 +35,7 @@
 "hits": []
 },
 "서울|강동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -49,7 +49,7 @@
 "hits": []
 },
 "서울|강북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -63,7 +63,7 @@
 "hits": []
 },
 "서울|강서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -77,7 +77,7 @@
 "hits": []
 },
 "서울|관악구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -91,7 +91,7 @@
 "hits": []
 },
 "서울|광진구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -105,7 +105,7 @@
 "hits": []
 },
 "서울|구로구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -119,7 +119,7 @@
 "hits": []
 },
 "서울|금천구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -133,7 +133,7 @@
 "hits": []
 },
 "서울|노원구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -147,7 +147,7 @@
 "hits": []
 },
 "서울|도봉구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -161,7 +161,7 @@
 "hits": []
 },
 "서울|동대문구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -175,29 +175,34 @@
 "hits": []
 },
 "서울|동작구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
-"n": 1
+"n": 2
 }
 },
 "signal": "found",
-"n": 1,
+"n": 2,
 "gov": false,
 "double": false,
 "hits": [
+{
+"title": "[가전 트렌드] 세대당 최대 21만 원… 동작구, 가정용 음식물 감량기 100대 지원 外 - 베이비뉴스",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85eWRLdUZ0a1daUnRhLXk4SER3OVVxYXVWZ0Rmb1E0d0JQSFBDWEl1OXNqNVNtbXJNNHR6Umg2NndBMm91X3pQWHRGNThsMFpBRml2Q3BjR3VCVGtNY1dHUlRpUDcwMDd4eERiRg?oc=5",
+"published": "2026-08-18T16:00:00+09:00",
+"via": "google-news"
+},
 {
 "title": "동작구, 가정용 음식물 감량기 100대 지원… 세대당 최대 21만원 - 핀포인트뉴스",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XNWxBMUl6cGdFdUEwd2paS2JRRG5kZzdXUVFJNGpwa3NVSFR5SEROUWYtcVg4QWxsR2JsOGM0S29BdkZMZS1jNTkzY1VwR2F5YXhXQWZJSUx6YWZZbWxZVEE2YmJqd3lmWXUzN1dOXy04bknSAXdBVV95cUxOSkZVTWhLTUhIOTFyckRNUlVpTEt1Z2Q4MFdZM18zbmZ0bkhRdmNOT05lWWhXZWpxWVFidVNPZW5HR2tPU0o0S0lqZXNNeDgwbjA3bDJEU1BkbEJlQzBFbWd6RDdURjdSekYzTUNkS2RuNVltak9ZNA?oc=5",
 "published": "2026-08-14T16:00:00+09:00",
 "via": "google-news"
 }
-],
-"stale": true
+]
 },
 "서울|마포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -210,8 +215,8 @@
 "double": false,
 "hits": [
 {
-"title": "음식물쓰레기 '쏙'·구매 부담 '뚝' 마포구, 음식물 감량기 구매비 지원 - 연합뉴스",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pbkxHVy1RSFZNaFF4MTl1dkRQOWZ2ZEE3elFmemNXSWVIdkJyOHpwdVU3dW0zZkR6ZFVyMVRZRmdJOWRtZHh1NnhZRUhOUVBJdll2bFVITURXOGc?oc=5",
+"title": "마포구, 가정용 음식물쓰레기 감량기 구매비 30% 지원 - 연합뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUzMxb0I4WVRpOHRDTzA5bUdzdTkzTnN4QUlwbWpwUm5sZHgzWU5HT0ZRT1h5Y21pOE11bzJZUjdtRnlmN0Z3dGpqSnM4RUhnN3hkcG5rMDVnSG_SAWBBVV95cUxNbFlBRmM4LXZRSVZmSDhrZmxLZjVGMGFpNF9EaVhjaTliRjMzQnpRR0MwMDlLaWNiMjZJaHhQcTd1bnZqZnd5Zmpnbm9HNFhVd3RJLUpkdEVfcWV4SGdWR0M?oc=5",
 "published": "2026-10-26T16:00:00+09:00",
 "via": "google-news"
 },
@@ -222,15 +227,15 @@
 "via": "google-news"
 },
 {
-"title": "마포구, 가정용 음식물쓰레기 감량기 구매비 30% 지원 - 연합뉴스",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUzMxb0I4WVRpOHRDTzA5bUdzdTkzTnN4QUlwbWpwUm5sZHgzWU5HT0ZRT1h5Y21pOE11bzJZUjdtRnlmN0Z3dGpqSnM4RUhnN3hkcG5rMDVnSG_SAWBBVV95cUxNbFlBRmM4LXZRSVZmSDhrZmxLZjVGMGFpNF9EaVhjaTliRjMzQnpRR0MwMDlLaWNiMjZJaHhQcTd1bnZqZnd5Zmpnbm9HNFhVd3RJLUpkdEVfcWV4SGdWR0M?oc=5",
+"title": "음식물쓰레기 '쏙'·구매 부담 '뚝' 마포구, 음식물 감량기 구매비 지원 - 연합뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pbkxHVy1RSFZNaFF4MTl1dkRQOWZ2ZEE3elFmemNXSWVIdkJyOHpwdVU3dW0zZkR6ZFVyMVRZRmdJOWRtZHh1NnhZRUhOUVBJdll2bFVITURXOGc?oc=5",
 "published": "2026-10-26T16:00:00+09:00",
 "via": "google-news"
 }
 ]
 },
 "서울|서대문구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -244,7 +249,7 @@
 "hits": []
 },
 "서울|서초구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -258,7 +263,7 @@
 "hits": []
 },
 "서울|성동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -272,7 +277,7 @@
 "hits": []
 },
 "서울|성북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -286,7 +291,7 @@
 "hits": []
 },
 "서울|송파구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -297,11 +302,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "서울|양천구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -322,7 +326,7 @@
 ]
 },
 "서울|영등포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -336,7 +340,7 @@
 "hits": []
 },
 "서울|용산구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -350,7 +354,7 @@
 "hits": []
 },
 "서울|은평구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -371,7 +375,7 @@
 ]
 },
 "서울|종로구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -385,7 +389,7 @@
 "hits": []
 },
 "서울|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -399,7 +403,7 @@
 "hits": []
 },
 "서울|중랑구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -410,11 +414,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "부산|강서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -428,7 +431,7 @@
 "hits": []
 },
 "부산|금정구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -442,7 +445,7 @@
 "hits": []
 },
 "부산|기장군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -456,7 +459,7 @@
 "hits": []
 },
 "부산|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -470,7 +473,7 @@
 "hits": []
 },
 "부산|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -484,7 +487,7 @@
 "hits": []
 },
 "부산|동래구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -498,7 +501,7 @@
 "hits": []
 },
 "부산|부산진구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -512,7 +515,7 @@
 "hits": []
 },
 "부산|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -526,7 +529,7 @@
 "hits": []
 },
 "부산|사상구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -540,7 +543,7 @@
 "hits": []
 },
 "부산|사하구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -554,7 +557,7 @@
 "hits": []
 },
 "부산|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -568,7 +571,7 @@
 "hits": []
 },
 "부산|수영구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -582,7 +585,7 @@
 "hits": []
 },
 "부산|연제구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -596,7 +599,7 @@
 "hits": []
 },
 "부산|영도구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -610,7 +613,7 @@
 "hits": []
 },
 "부산|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -624,7 +627,7 @@
 "hits": []
 },
 "부산|해운대구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -638,7 +641,7 @@
 "hits": []
 },
 "대구|군위군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -652,7 +655,7 @@
 "hits": []
 },
 "대구|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -666,7 +669,7 @@
 "hits": []
 },
 "대구|달서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -687,7 +690,7 @@
 ]
 },
 "대구|달성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -701,7 +704,7 @@
 "hits": []
 },
 "대구|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -726,10 +729,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "대구|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -754,10 +758,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "대구|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -771,7 +776,7 @@
 "hits": []
 },
 "인천|강화군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -785,7 +790,7 @@
 "hits": []
 },
 "인천|검단구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -799,7 +804,7 @@
 "hits": []
 },
 "인천|계양구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -813,7 +818,7 @@
 "hits": []
 },
 "인천|남동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -838,10 +843,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "인천|부평구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -855,7 +861,7 @@
 "hits": []
 },
 "인천|서해구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -869,7 +875,7 @@
 "hits": []
 },
 "인천|연수구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -883,7 +889,7 @@
 "hits": []
 },
 "인천|영종구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -897,7 +903,7 @@
 "hits": []
 },
 "인천|옹진군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -908,11 +914,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "인천|제물포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -926,7 +931,7 @@
 "hits": []
 },
 "대전|대덕구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -940,7 +945,7 @@
 "hits": []
 },
 "대전|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -954,7 +959,7 @@
 "hits": []
 },
 "대전|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -968,7 +973,7 @@
 "hits": []
 },
 "대전|유성구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -982,7 +987,7 @@
 "hits": []
 },
 "대전|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -996,7 +1001,7 @@
 "hits": []
 },
 "울산|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1010,7 +1015,7 @@
 "hits": []
 },
 "울산|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1024,7 +1029,7 @@
 "hits": []
 },
 "울산|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1038,7 +1043,7 @@
 "hits": []
 },
 "울산|울주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1063,10 +1068,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "세종|세종특별자치시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1080,7 +1086,7 @@
 "hits": []
 },
 "경기|가평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1094,7 +1100,7 @@
 "hits": []
 },
 "경기|고양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1108,7 +1114,7 @@
 "hits": []
 },
 "경기|과천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1121,15 +1127,15 @@
 "double": false,
 "hits": [
 {
-"title": "최지희 과천시의원, 시민 지원사업 운영 개선·음식물처리기 구매 지원 제안 - 신아일보",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EbEtMejBVeWRCZkN5Y1dvMUxqTGJQLXE3WmlzUHJETDdTbnBEUEhvaWJIY0FjQkNyckFnbjgzN2pyeVdsWUlKdlZvVW9HYTB1eWFKMU0tT285Z2lheDR3RmJnNVlBZ1VBcjVTTUVmRlI?oc=5",
-"published": "2026-12-14T16:58:17+09:00",
+"title": "과천시의회 최지희 의원, 시민 지원사업 운영 개선·가정용 음식물처리기 구매지원 제안 - 경인신문",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nWnhUbThGbXo0YVFVM0c4U2Jva2l6WWVNY3h1U0VmX2VuVzF1bjFScU5mTkVOaF9UOTNnNlRObDBlUU54NG9oN1I1M1lYWUtMZDZMVU5UTnYxQXIwOUszU0xEcF91aDg?oc=5",
+"published": "2026-12-14T16:24:48+09:00",
 "via": "google-news"
 }
 ]
 },
 "경기|광명시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1143,7 +1149,7 @@
 "hits": []
 },
 "경기|광주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1157,7 +1163,7 @@
 "hits": []
 },
 "경기|구리시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1171,7 +1177,7 @@
 "hits": []
 },
 "경기|군포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1185,7 +1191,7 @@
 "hits": []
 },
 "경기|김포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1199,7 +1205,7 @@
 "hits": []
 },
 "경기|남양주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1213,7 +1219,7 @@
 "hits": []
 },
 "경기|동두천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1245,10 +1251,11 @@
 "published": "2026-09-25T16:00:00+09:00",
 "via": "google-news"
 }
-]
+],
+"stale": true
 },
 "경기|성남시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1262,7 +1269,7 @@
 "hits": []
 },
 "경기|수원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1294,10 +1301,11 @@
 "published": "2026-09-26T16:00:00+09:00",
 "via": "google-news"
 }
-]
+],
+"stale": true
 },
 "경기|안산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1311,7 +1319,7 @@
 "hits": []
 },
 "경기|안성시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1336,10 +1344,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|양주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1353,7 +1362,7 @@
 "hits": []
 },
 "경기|양평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1378,7 +1387,8 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|연천군": {
 "checked_at": "2026-12-18T21:25:26+09:00",
@@ -1392,10 +1402,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|오산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1409,7 +1420,7 @@
 "hits": []
 },
 "경기|용인시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1423,7 +1434,7 @@
 "hits": []
 },
 "경기|의왕시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1437,7 +1448,7 @@
 "hits": []
 },
 "경기|의정부시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1458,7 +1469,7 @@
 ]
 },
 "경기|이천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1472,7 +1483,7 @@
 "hits": []
 },
 "경기|파주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1486,7 +1497,7 @@
 "hits": []
 },
 "경기|평택시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1500,7 +1511,7 @@
 "hits": []
 },
 "경기|포천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1514,7 +1525,7 @@
 "hits": []
 },
 "경기|하남시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1528,7 +1539,7 @@
 "hits": []
 },
 "경기|화성시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1549,7 +1560,7 @@
 ]
 },
 "강원|강릉시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1563,7 +1574,7 @@
 "hits": []
 },
 "강원|고성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1577,7 +1588,7 @@
 "hits": []
 },
 "강원|동해시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1591,7 +1602,7 @@
 "hits": []
 },
 "강원|삼척시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1605,7 +1616,7 @@
 "hits": []
 },
 "강원|속초시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1619,7 +1630,7 @@
 "hits": []
 },
 "강원|양구군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1633,7 +1644,7 @@
 "hits": []
 },
 "강원|양양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1647,7 +1658,7 @@
 "hits": []
 },
 "강원|영월군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1661,7 +1672,7 @@
 "hits": []
 },
 "강원|원주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1682,7 +1693,7 @@
 ]
 },
 "강원|인제군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1696,7 +1707,7 @@
 "hits": []
 },
 "강원|정선군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1710,7 +1721,7 @@
 "hits": []
 },
 "강원|철원군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1724,7 +1735,7 @@
 "hits": []
 },
 "강원|춘천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1738,7 +1749,7 @@
 "hits": []
 },
 "강원|태백시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1752,7 +1763,7 @@
 "hits": []
 },
 "강원|평창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1766,7 +1777,7 @@
 "hits": []
 },
 "강원|홍천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1780,7 +1791,7 @@
 "hits": []
 },
 "강원|화천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1794,7 +1805,7 @@
 "hits": []
 },
 "강원|횡성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1808,7 +1819,7 @@
 "hits": []
 },
 "충북|괴산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1822,7 +1833,7 @@
 "hits": []
 },
 "충북|단양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1836,7 +1847,7 @@
 "hits": []
 },
 "충북|보은군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1850,7 +1861,7 @@
 "hits": []
 },
 "충북|영동군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1864,7 +1875,7 @@
 "hits": []
 },
 "충북|옥천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1878,7 +1889,7 @@
 "hits": []
 },
 "충북|음성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1892,7 +1903,7 @@
 "hits": []
 },
 "충북|제천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1906,7 +1917,7 @@
 "hits": []
 },
 "충북|증평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1920,7 +1931,7 @@
 "hits": []
 },
 "충북|진천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1934,7 +1945,7 @@
 "hits": []
 },
 "충북|청주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1948,7 +1959,7 @@
 "hits": []
 },
 "충북|충주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1962,7 +1973,7 @@
 "hits": []
 },
 "충남|계룡시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1976,7 +1987,7 @@
 "hits": []
 },
 "충남|공주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -1990,7 +2001,7 @@
 "hits": []
 },
 "충남|금산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2004,7 +2015,7 @@
 "hits": []
 },
 "충남|논산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2018,7 +2029,7 @@
 "hits": []
 },
 "충남|당진시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2032,7 +2043,7 @@
 "hits": []
 },
 "충남|보령시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2046,7 +2057,7 @@
 "hits": []
 },
 "충남|부여군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2060,7 +2071,7 @@
 "hits": []
 },
 "충남|서산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2074,7 +2085,7 @@
 "hits": []
 },
 "충남|서천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2088,7 +2099,7 @@
 "hits": []
 },
 "충남|아산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2102,7 +2113,7 @@
 "hits": []
 },
 "충남|예산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2116,7 +2127,7 @@
 "hits": []
 },
 "충남|천안시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2137,7 +2148,7 @@
 ]
 },
 "충남|청양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2151,7 +2162,7 @@
 "hits": []
 },
 "충남|태안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2165,7 +2176,7 @@
 "hits": []
 },
 "충남|홍성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2179,7 +2190,7 @@
 "hits": []
 },
 "전북|고창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2193,7 +2204,7 @@
 "hits": []
 },
 "전북|군산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2207,7 +2218,7 @@
 "hits": []
 },
 "전북|김제시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2221,7 +2232,7 @@
 "hits": []
 },
 "전북|남원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2235,7 +2246,7 @@
 "hits": []
 },
 "전북|무주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2249,7 +2260,7 @@
 "hits": []
 },
 "전북|부안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2263,7 +2274,7 @@
 "hits": []
 },
 "전북|순창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2277,7 +2288,7 @@
 "hits": []
 },
 "전북|완주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2291,7 +2302,7 @@
 "hits": []
 },
 "전북|익산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2305,7 +2316,7 @@
 "hits": []
 },
 "전북|임실군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2319,7 +2330,7 @@
 "hits": []
 },
 "전북|장수군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2333,7 +2344,7 @@
 "hits": []
 },
 "전북|전주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2347,7 +2358,7 @@
 "hits": []
 },
 "전북|정읍시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2361,7 +2372,7 @@
 "hits": []
 },
 "전북|진안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2375,7 +2386,7 @@
 "hits": []
 },
 "전남광주|강진군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2389,7 +2400,7 @@
 "hits": []
 },
 "전남광주|고흥군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2403,7 +2414,7 @@
 "hits": []
 },
 "전남광주|곡성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2417,7 +2428,7 @@
 "hits": []
 },
 "전남광주|광산구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2428,11 +2439,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "전남광주|광양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2446,7 +2456,7 @@
 "hits": []
 },
 "전남광주|구례군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2460,7 +2470,7 @@
 "hits": []
 },
 "전남광주|나주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2474,7 +2484,7 @@
 "hits": []
 },
 "전남광주|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2488,7 +2498,7 @@
 "hits": []
 },
 "전남광주|담양군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2499,11 +2509,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "전남광주|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2517,7 +2526,7 @@
 "hits": []
 },
 "전남광주|목포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2531,7 +2540,7 @@
 "hits": []
 },
 "전남광주|무안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2545,7 +2554,7 @@
 "hits": []
 },
 "전남광주|보성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2559,7 +2568,7 @@
 "hits": []
 },
 "전남광주|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2573,7 +2582,7 @@
 "hits": []
 },
 "전남광주|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2587,7 +2596,7 @@
 "hits": []
 },
 "전남광주|순천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2601,7 +2610,7 @@
 "hits": []
 },
 "전남광주|신안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2615,7 +2624,7 @@
 "hits": []
 },
 "전남광주|여수시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2629,7 +2638,7 @@
 "hits": []
 },
 "전남광주|영광군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2643,7 +2652,7 @@
 "hits": []
 },
 "전남광주|영암군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2657,7 +2666,7 @@
 "hits": []
 },
 "전남광주|완도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2671,7 +2680,7 @@
 "hits": []
 },
 "전남광주|장성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2685,7 +2694,7 @@
 "hits": []
 },
 "전남광주|장흥군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2699,7 +2708,7 @@
 "hits": []
 },
 "전남광주|진도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2713,7 +2722,7 @@
 "hits": []
 },
 "전남광주|함평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2727,7 +2736,7 @@
 "hits": []
 },
 "전남광주|해남군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2741,7 +2750,7 @@
 "hits": []
 },
 "전남광주|화순군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2755,7 +2764,7 @@
 "hits": []
 },
 "경북|경산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2782,7 +2791,7 @@
 ]
 },
 "경북|경주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2796,7 +2805,7 @@
 "hits": []
 },
 "경북|고령군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2810,7 +2819,7 @@
 "hits": []
 },
 "경북|구미시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2824,7 +2833,7 @@
 "hits": []
 },
 "경북|김천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2838,7 +2847,7 @@
 "hits": []
 },
 "경북|문경시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2852,7 +2861,7 @@
 "hits": []
 },
 "경북|봉화군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2866,7 +2875,7 @@
 "hits": []
 },
 "경북|상주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2880,7 +2889,7 @@
 "hits": []
 },
 "경북|성주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2894,7 +2903,7 @@
 "hits": []
 },
 "경북|안동시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2908,7 +2917,7 @@
 "hits": []
 },
 "경북|영덕군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2922,7 +2931,7 @@
 "hits": []
 },
 "경북|영양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2936,7 +2945,7 @@
 "hits": []
 },
 "경북|영주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2950,7 +2959,7 @@
 "hits": []
 },
 "경북|영천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2964,7 +2973,7 @@
 "hits": []
 },
 "경북|예천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2978,7 +2987,7 @@
 "hits": []
 },
 "경북|울릉군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -2992,7 +3001,7 @@
 "hits": []
 },
 "경북|울진군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3006,7 +3015,7 @@
 "hits": []
 },
 "경북|의성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3020,7 +3029,7 @@
 "hits": []
 },
 "경북|청도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3034,7 +3043,7 @@
 "hits": []
 },
 "경북|청송군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3048,7 +3057,7 @@
 "hits": []
 },
 "경북|칠곡군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3062,7 +3071,7 @@
 "hits": []
 },
 "경북|포항시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3076,7 +3085,7 @@
 "hits": []
 },
 "경남|거제시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3090,7 +3099,7 @@
 "hits": []
 },
 "경남|거창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3104,7 +3113,7 @@
 "hits": []
 },
 "경남|고성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3118,7 +3127,7 @@
 "hits": []
 },
 "경남|김해시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3132,7 +3141,7 @@
 "hits": []
 },
 "경남|남해군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3146,7 +3155,7 @@
 "hits": []
 },
 "경남|밀양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3160,7 +3169,7 @@
 "hits": []
 },
 "경남|사천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3174,7 +3183,7 @@
 "hits": []
 },
 "경남|산청군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3188,7 +3197,7 @@
 "hits": []
 },
 "경남|양산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3202,7 +3211,7 @@
 "hits": []
 },
 "경남|의령군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3213,11 +3222,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "경남|진주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3231,7 +3239,7 @@
 "hits": []
 },
 "경남|창녕군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3245,7 +3253,7 @@
 "hits": []
 },
 "경남|창원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3259,7 +3267,7 @@
 "hits": []
 },
 "경남|통영시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3273,7 +3281,7 @@
 "hits": []
 },
 "경남|하동군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3287,7 +3295,7 @@
 "hits": []
 },
 "경남|함안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3301,7 +3309,7 @@
 "hits": []
 },
 "경남|함양군": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3312,11 +3320,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "경남|합천군": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3327,11 +3334,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "제주|서귀포시": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3342,11 +3348,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "제주|제주시": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3357,16 +3362,15 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 }
 }
 },
 "2027": {
-"updated_at": "2026-12-18T21:25:26+09:00",
+"updated_at": "2026-12-19T08:29:46+09:00",
 "regions": {
 "서울|강남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3380,7 +3384,7 @@
 "hits": []
 },
 "서울|강동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3394,7 +3398,7 @@
 "hits": []
 },
 "서울|강북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3408,7 +3412,7 @@
 "hits": []
 },
 "서울|강서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3422,7 +3426,7 @@
 "hits": []
 },
 "서울|관악구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3436,7 +3440,7 @@
 "hits": []
 },
 "서울|광진구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3450,7 +3454,7 @@
 "hits": []
 },
 "서울|구로구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3464,7 +3468,7 @@
 "hits": []
 },
 "서울|금천구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3478,7 +3482,7 @@
 "hits": []
 },
 "서울|노원구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3492,7 +3496,7 @@
 "hits": []
 },
 "서울|도봉구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3506,7 +3510,7 @@
 "hits": []
 },
 "서울|동대문구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3520,7 +3524,7 @@
 "hits": []
 },
 "서울|동작구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3531,11 +3535,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "서울|마포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3549,7 +3552,7 @@
 "hits": []
 },
 "서울|서대문구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3563,7 +3566,7 @@
 "hits": []
 },
 "서울|서초구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3577,7 +3580,7 @@
 "hits": []
 },
 "서울|성동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3591,7 +3594,7 @@
 "hits": []
 },
 "서울|성북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3605,7 +3608,7 @@
 "hits": []
 },
 "서울|송파구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3616,11 +3619,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "서울|양천구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3634,7 +3636,7 @@
 "hits": []
 },
 "서울|영등포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3648,7 +3650,7 @@
 "hits": []
 },
 "서울|용산구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3662,7 +3664,7 @@
 "hits": []
 },
 "서울|은평구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3676,7 +3678,7 @@
 "hits": []
 },
 "서울|종로구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3690,7 +3692,7 @@
 "hits": []
 },
 "서울|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3704,7 +3706,7 @@
 "hits": []
 },
 "서울|중랑구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3715,11 +3717,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "부산|강서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3733,7 +3734,7 @@
 "hits": []
 },
 "부산|금정구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3747,7 +3748,7 @@
 "hits": []
 },
 "부산|기장군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3761,7 +3762,7 @@
 "hits": []
 },
 "부산|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3775,7 +3776,7 @@
 "hits": []
 },
 "부산|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3789,7 +3790,7 @@
 "hits": []
 },
 "부산|동래구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3803,7 +3804,7 @@
 "hits": []
 },
 "부산|부산진구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3817,7 +3818,7 @@
 "hits": []
 },
 "부산|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3831,7 +3832,7 @@
 "hits": []
 },
 "부산|사상구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3845,7 +3846,7 @@
 "hits": []
 },
 "부산|사하구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3859,7 +3860,7 @@
 "hits": []
 },
 "부산|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3873,7 +3874,7 @@
 "hits": []
 },
 "부산|수영구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3887,7 +3888,7 @@
 "hits": []
 },
 "부산|연제구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3901,7 +3902,7 @@
 "hits": []
 },
 "부산|영도구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3915,7 +3916,7 @@
 "hits": []
 },
 "부산|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3929,7 +3930,7 @@
 "hits": []
 },
 "부산|해운대구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3943,7 +3944,7 @@
 "hits": []
 },
 "대구|군위군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3957,7 +3958,7 @@
 "hits": []
 },
 "대구|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3971,7 +3972,7 @@
 "hits": []
 },
 "대구|달서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3985,7 +3986,7 @@
 "hits": []
 },
 "대구|달성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -3999,7 +4000,7 @@
 "hits": []
 },
 "대구|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4024,10 +4025,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "대구|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4052,10 +4054,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "대구|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4069,7 +4072,7 @@
 "hits": []
 },
 "인천|강화군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4083,7 +4086,7 @@
 "hits": []
 },
 "인천|검단구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4097,7 +4100,7 @@
 "hits": []
 },
 "인천|계양구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4111,7 +4114,7 @@
 "hits": []
 },
 "인천|남동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4136,10 +4139,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "인천|부평구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4153,7 +4157,7 @@
 "hits": []
 },
 "인천|서해구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4167,7 +4171,7 @@
 "hits": []
 },
 "인천|연수구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4181,7 +4185,7 @@
 "hits": []
 },
 "인천|영종구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4195,7 +4199,7 @@
 "hits": []
 },
 "인천|옹진군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4206,11 +4210,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "인천|제물포구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4224,7 +4227,7 @@
 "hits": []
 },
 "대전|대덕구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4238,7 +4241,7 @@
 "hits": []
 },
 "대전|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4252,7 +4255,7 @@
 "hits": []
 },
 "대전|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4266,7 +4269,7 @@
 "hits": []
 },
 "대전|유성구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4280,7 +4283,7 @@
 "hits": []
 },
 "대전|중구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4294,7 +4297,7 @@
 "hits": []
 },
 "울산|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4308,7 +4311,7 @@
 "hits": []
 },
 "울산|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4322,7 +4325,7 @@
 "hits": []
 },
 "울산|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4336,7 +4339,7 @@
 "hits": []
 },
 "울산|울주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4361,10 +4364,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "세종|세종특별자치시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4378,7 +4382,7 @@
 "hits": []
 },
 "경기|가평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4392,7 +4396,7 @@
 "hits": []
 },
 "경기|고양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4406,7 +4410,7 @@
 "hits": []
 },
 "경기|과천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4420,7 +4424,7 @@
 "hits": []
 },
 "경기|광명시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4434,7 +4438,7 @@
 "hits": []
 },
 "경기|광주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4448,7 +4452,7 @@
 "hits": []
 },
 "경기|구리시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4462,7 +4466,7 @@
 "hits": []
 },
 "경기|군포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4476,7 +4480,7 @@
 "hits": []
 },
 "경기|김포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4490,7 +4494,7 @@
 "hits": []
 },
 "경기|남양주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4504,7 +4508,7 @@
 "hits": []
 },
 "경기|동두천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4529,10 +4533,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|성남시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4546,7 +4551,7 @@
 "hits": []
 },
 "경기|수원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4571,10 +4576,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|안산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4588,7 +4594,7 @@
 "hits": []
 },
 "경기|안성시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4613,10 +4619,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|양주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4630,7 +4637,7 @@
 "hits": []
 },
 "경기|양평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4655,7 +4662,8 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|연천군": {
 "checked_at": "2026-12-18T21:25:26+09:00",
@@ -4669,10 +4677,11 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": []
+"hits": [],
+"stale": true
 },
 "경기|오산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4686,7 +4695,7 @@
 "hits": []
 },
 "경기|용인시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4700,7 +4709,7 @@
 "hits": []
 },
 "경기|의왕시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4714,7 +4723,7 @@
 "hits": []
 },
 "경기|의정부시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4728,7 +4737,7 @@
 "hits": []
 },
 "경기|이천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4742,7 +4751,7 @@
 "hits": []
 },
 "경기|파주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4756,7 +4765,7 @@
 "hits": []
 },
 "경기|평택시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4770,7 +4779,7 @@
 "hits": []
 },
 "경기|포천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4784,7 +4793,7 @@
 "hits": []
 },
 "경기|하남시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4798,7 +4807,7 @@
 "hits": []
 },
 "경기|화성시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4812,7 +4821,7 @@
 "hits": []
 },
 "강원|강릉시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4826,7 +4835,7 @@
 "hits": []
 },
 "강원|고성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4840,7 +4849,7 @@
 "hits": []
 },
 "강원|동해시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4854,7 +4863,7 @@
 "hits": []
 },
 "강원|삼척시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4868,7 +4877,7 @@
 "hits": []
 },
 "강원|속초시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4882,7 +4891,7 @@
 "hits": []
 },
 "강원|양구군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4896,7 +4905,7 @@
 "hits": []
 },
 "강원|양양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4910,7 +4919,7 @@
 "hits": []
 },
 "강원|영월군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4924,7 +4933,7 @@
 "hits": []
 },
 "강원|원주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4938,7 +4947,7 @@
 "hits": []
 },
 "강원|인제군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4952,7 +4961,7 @@
 "hits": []
 },
 "강원|정선군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4966,7 +4975,7 @@
 "hits": []
 },
 "강원|철원군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4980,7 +4989,7 @@
 "hits": []
 },
 "강원|춘천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -4994,7 +5003,7 @@
 "hits": []
 },
 "강원|태백시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5008,7 +5017,7 @@
 "hits": []
 },
 "강원|평창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5022,7 +5031,7 @@
 "hits": []
 },
 "강원|홍천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5036,7 +5045,7 @@
 "hits": []
 },
 "강원|화천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5050,7 +5059,7 @@
 "hits": []
 },
 "강원|횡성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5064,7 +5073,7 @@
 "hits": []
 },
 "충북|괴산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5078,7 +5087,7 @@
 "hits": []
 },
 "충북|단양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5092,7 +5101,7 @@
 "hits": []
 },
 "충북|보은군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5106,7 +5115,7 @@
 "hits": []
 },
 "충북|영동군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5120,7 +5129,7 @@
 "hits": []
 },
 "충북|옥천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5134,7 +5143,7 @@
 "hits": []
 },
 "충북|음성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5148,7 +5157,7 @@
 "hits": []
 },
 "충북|제천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5162,7 +5171,7 @@
 "hits": []
 },
 "충북|증평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5176,7 +5185,7 @@
 "hits": []
 },
 "충북|진천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5190,7 +5199,7 @@
 "hits": []
 },
 "충북|청주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5204,7 +5213,7 @@
 "hits": []
 },
 "충북|충주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5218,7 +5227,7 @@
 "hits": []
 },
 "충남|계룡시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5232,7 +5241,7 @@
 "hits": []
 },
 "충남|공주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5246,7 +5255,7 @@
 "hits": []
 },
 "충남|금산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5260,7 +5269,7 @@
 "hits": []
 },
 "충남|논산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5274,7 +5283,7 @@
 "hits": []
 },
 "충남|당진시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5288,7 +5297,7 @@
 "hits": []
 },
 "충남|보령시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5302,7 +5311,7 @@
 "hits": []
 },
 "충남|부여군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5316,7 +5325,7 @@
 "hits": []
 },
 "충남|서산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5330,7 +5339,7 @@
 "hits": []
 },
 "충남|서천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5344,7 +5353,7 @@
 "hits": []
 },
 "충남|아산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5358,7 +5367,7 @@
 "hits": []
 },
 "충남|예산군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5372,7 +5381,7 @@
 "hits": []
 },
 "충남|천안시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5386,7 +5395,7 @@
 "hits": []
 },
 "충남|청양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5400,7 +5409,7 @@
 "hits": []
 },
 "충남|태안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5414,7 +5423,7 @@
 "hits": []
 },
 "충남|홍성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5428,7 +5437,7 @@
 "hits": []
 },
 "전북|고창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5442,7 +5451,7 @@
 "hits": []
 },
 "전북|군산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5456,7 +5465,7 @@
 "hits": []
 },
 "전북|김제시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5470,7 +5479,7 @@
 "hits": []
 },
 "전북|남원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5484,7 +5493,7 @@
 "hits": []
 },
 "전북|무주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5498,7 +5507,7 @@
 "hits": []
 },
 "전북|부안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5512,7 +5521,7 @@
 "hits": []
 },
 "전북|순창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5526,7 +5535,7 @@
 "hits": []
 },
 "전북|완주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5540,7 +5549,7 @@
 "hits": []
 },
 "전북|익산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5554,7 +5563,7 @@
 "hits": []
 },
 "전북|임실군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5568,7 +5577,7 @@
 "hits": []
 },
 "전북|장수군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5582,7 +5591,7 @@
 "hits": []
 },
 "전북|전주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5596,7 +5605,7 @@
 "hits": []
 },
 "전북|정읍시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5610,7 +5619,7 @@
 "hits": []
 },
 "전북|진안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5624,7 +5633,7 @@
 "hits": []
 },
 "전남광주|강진군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5638,7 +5647,7 @@
 "hits": []
 },
 "전남광주|고흥군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5652,7 +5661,7 @@
 "hits": []
 },
 "전남광주|곡성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5666,7 +5675,7 @@
 "hits": []
 },
 "전남광주|광산구": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5677,11 +5686,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "전남광주|광양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5695,7 +5703,7 @@
 "hits": []
 },
 "전남광주|구례군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5709,7 +5717,7 @@
 "hits": []
 },
 "전남광주|나주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5723,7 +5731,7 @@
 "hits": []
 },
 "전남광주|남구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5737,7 +5745,7 @@
 "hits": []
 },
 "전남광주|담양군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5748,11 +5756,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "전남광주|동구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5766,7 +5773,7 @@
 "hits": []
 },
 "전남광주|목포시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5780,7 +5787,7 @@
 "hits": []
 },
 "전남광주|무안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5794,7 +5801,7 @@
 "hits": []
 },
 "전남광주|보성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5808,7 +5815,7 @@
 "hits": []
 },
 "전남광주|북구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5822,7 +5829,7 @@
 "hits": []
 },
 "전남광주|서구": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5836,7 +5843,7 @@
 "hits": []
 },
 "전남광주|순천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5850,7 +5857,7 @@
 "hits": []
 },
 "전남광주|신안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5864,7 +5871,7 @@
 "hits": []
 },
 "전남광주|여수시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5878,7 +5885,7 @@
 "hits": []
 },
 "전남광주|영광군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5892,7 +5899,7 @@
 "hits": []
 },
 "전남광주|영암군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5906,7 +5913,7 @@
 "hits": []
 },
 "전남광주|완도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5920,7 +5927,7 @@
 "hits": []
 },
 "전남광주|장성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5934,7 +5941,7 @@
 "hits": []
 },
 "전남광주|장흥군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5948,7 +5955,7 @@
 "hits": []
 },
 "전남광주|진도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5962,7 +5969,7 @@
 "hits": []
 },
 "전남광주|함평군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5976,7 +5983,7 @@
 "hits": []
 },
 "전남광주|해남군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -5990,7 +5997,7 @@
 "hits": []
 },
 "전남광주|화순군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6004,7 +6011,7 @@
 "hits": []
 },
 "경북|경산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6018,7 +6025,7 @@
 "hits": []
 },
 "경북|경주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6032,7 +6039,7 @@
 "hits": []
 },
 "경북|고령군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6046,7 +6053,7 @@
 "hits": []
 },
 "경북|구미시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6060,7 +6067,7 @@
 "hits": []
 },
 "경북|김천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6074,7 +6081,7 @@
 "hits": []
 },
 "경북|문경시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6088,7 +6095,7 @@
 "hits": []
 },
 "경북|봉화군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6102,7 +6109,7 @@
 "hits": []
 },
 "경북|상주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6116,7 +6123,7 @@
 "hits": []
 },
 "경북|성주군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6130,7 +6137,7 @@
 "hits": []
 },
 "경북|안동시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6144,7 +6151,7 @@
 "hits": []
 },
 "경북|영덕군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6158,7 +6165,7 @@
 "hits": []
 },
 "경북|영양군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6172,7 +6179,7 @@
 "hits": []
 },
 "경북|영주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6186,7 +6193,7 @@
 "hits": []
 },
 "경북|영천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6200,7 +6207,7 @@
 "hits": []
 },
 "경북|예천군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6214,7 +6221,7 @@
 "hits": []
 },
 "경북|울릉군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6228,7 +6235,7 @@
 "hits": []
 },
 "경북|울진군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6242,7 +6249,7 @@
 "hits": []
 },
 "경북|의성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6256,7 +6263,7 @@
 "hits": []
 },
 "경북|청도군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6270,7 +6277,7 @@
 "hits": []
 },
 "경북|청송군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6284,7 +6291,7 @@
 "hits": []
 },
 "경북|칠곡군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6298,7 +6305,7 @@
 "hits": []
 },
 "경북|포항시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6312,7 +6319,7 @@
 "hits": []
 },
 "경남|거제시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6326,7 +6333,7 @@
 "hits": []
 },
 "경남|거창군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6340,7 +6347,7 @@
 "hits": []
 },
 "경남|고성군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6354,7 +6361,7 @@
 "hits": []
 },
 "경남|김해시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6368,7 +6375,7 @@
 "hits": []
 },
 "경남|남해군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6382,7 +6389,7 @@
 "hits": []
 },
 "경남|밀양시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6396,7 +6403,7 @@
 "hits": []
 },
 "경남|사천시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6410,7 +6417,7 @@
 "hits": []
 },
 "경남|산청군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6424,7 +6431,7 @@
 "hits": []
 },
 "경남|양산시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6438,7 +6445,7 @@
 "hits": []
 },
 "경남|의령군": {
-"checked_at": "2026-12-18T08:29:05+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6449,11 +6456,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "경남|진주시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6467,7 +6473,7 @@
 "hits": []
 },
 "경남|창녕군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6481,7 +6487,7 @@
 "hits": []
 },
 "경남|창원시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6495,7 +6501,7 @@
 "hits": []
 },
 "경남|통영시": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6509,7 +6515,7 @@
 "hits": []
 },
 "경남|하동군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6523,7 +6529,7 @@
 "hits": []
 },
 "경남|함안군": {
-"checked_at": "2026-12-18T21:25:26+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6537,7 +6543,7 @@
 "hits": []
 },
 "경남|함양군": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6548,11 +6554,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "경남|합천군": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6563,11 +6568,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "제주|서귀포시": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6578,11 +6582,10 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 },
 "제주|제주시": {
-"checked_at": "2026-12-17T21:46:18+09:00",
+"checked_at": "2026-12-19T08:29:46+09:00",
 "engines": {
 "google": {
 "status": "ok",
@@ -6593,8 +6596,7 @@
 "n": 0,
 "gov": false,
 "double": false,
-"hits": [],
-"stale": true
+"hits": []
 }
 }
 }
